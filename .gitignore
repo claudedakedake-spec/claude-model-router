@@ -1,2 +1,8 @@
 *-workspace/
 .DS_Store
+
+.playwright-mcp/
+*.log
+.env
+.env.*
+node_modules/
